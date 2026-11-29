@@ -19,7 +19,7 @@
             "open_issues": 124,
             "owner": "bmild",
             "repo": "nerf",
-            "stars": 10958,
+            "stars": 10957,
             "topics": [
               "nerf",
               "neural-radiance-fields"
@@ -67,7 +67,7 @@
             "open_issues": 126,
             "owner": "hbb1",
             "repo": "2d-gaussian-splatting",
-            "stars": 3345,
+            "stars": 3344,
             "topics": [
               "gaussian-splatting",
               "novel-view-synthesis",
@@ -656,7 +656,7 @@
                 "open_issues": 3,
                 "owner": "eriksandstroem",
                 "repo": "Point-SLAM",
-                "stars": 487,
+                "stars": 488,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2083,7 +2083,7 @@
                 "open_issues": 53,
                 "owner": "spla-tam",
                 "repo": "SplaTAM",
-                "stars": 2224,
+                "stars": 2225,
                 "topics": [
                   "computer-vision",
                   "cvpr2024",
@@ -2110,7 +2110,7 @@
                 "open_issues": 101,
                 "owner": "muskie82",
                 "repo": "MonoGS",
-                "stars": 2197,
+                "stars": 2199,
                 "topics": [
                   "computer-vision",
                   "cvpr2024",
@@ -2227,7 +2227,7 @@
                 "open_issues": 36,
                 "owner": "Lab-of-AI-and-Robotics",
                 "repo": "GS_ICP_SLAM",
-                "stars": 543,
+                "stars": 544,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3731,12 +3731,23 @@
                 "id": 1441414953,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-04T16:04:26Z",
+                "last_commit": "2026-11-28T22:15:54Z",
                 "open_issues": 0,
                 "owner": "jhakrraman",
                 "repo": "VCS-SLAM",
                 "stars": 1,
-                "topics": []
+                "topics": [
+                  "consistent-slam",
+                  "gaussian-splats",
+                  "gaussian-splatting",
+                  "gaussian-splatting-slam",
+                  "gaussian-splattings",
+                  "rgbd-slam",
+                  "scene-understanding",
+                  "semantic-mapping",
+                  "semantic-mappings",
+                  "semantic-slam"
+                ]
               },
               "first_seen": "2026-11-24T06:58:20.127Z"
             }
@@ -3872,7 +3883,7 @@
                 "open_issues": 0,
                 "owner": "PRBonn",
                 "repo": "2DGS-SLAM",
-                "stars": 192,
+                "stars": 193,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -4200,7 +4211,7 @@
                 "id": 1469947514,
                 "language": null,
                 "license": null,
-                "last_commit": "2026-11-25T13:31:33Z",
+                "last_commit": "2026-11-28T07:32:16Z",
                 "open_issues": 0,
                 "owner": "InSAI-Lab",
                 "repo": "GOLD-SLAM",
@@ -4862,7 +4873,7 @@
                 "open_issues": 0,
                 "owner": "Qianzhong-Chen",
                 "repo": "grad_nav",
-                "stars": 119,
+                "stars": 120,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -5163,27 +5174,6 @@
             },
             {
               "node_type": "item",
-              "title": "LocNDF: Neural Distance Field Mapping for Robot Localization, RAL, 2023. [Paper",
-              "description": "PRBonn/LocNDF",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "LocNDF: Neural Distance Field Mapping for Robot Localization",
-                "homepage": null,
-                "id": 659623008,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2024-04-04T05:38:10Z",
-                "open_issues": 2,
-                "owner": "PRBonn",
-                "repo": "LocNDF",
-                "stars": 153,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T06:57:01.585Z"
-            },
-            {
-              "node_type": "item",
               "title": "SplatLoc: 3D Gaussian Splatting-based Visual Localization for Augmented Reality, arXiv, 2024. [Paper",
               "description": "] [Website] [Code]",
               "children": [],
@@ -5198,6 +5188,27 @@
                 "open_issues": 0,
                 "owner": "zhaihongjia",
                 "repo": "SplatLoc",
+                "stars": 154,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T06:57:01.585Z"
+            },
+            {
+              "node_type": "item",
+              "title": "LocNDF: Neural Distance Field Mapping for Robot Localization, RAL, 2023. [Paper",
+              "description": "PRBonn/LocNDF",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "LocNDF: Neural Distance Field Mapping for Robot Localization",
+                "homepage": null,
+                "id": 659623008,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2024-04-04T05:38:10Z",
+                "open_issues": 2,
+                "owner": "PRBonn",
+                "repo": "LocNDF",
                 "stars": 153,
                 "topics": []
               },
@@ -5456,7 +5467,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:45:09.912Z",
+    "last_updated": "2026-11-29T03:46:08.709Z",
     "original_repository_info": {
       "archived": false,
       "description": "A comprehensive list of Implicit Representations, NeRF and 3D Gaussian Splatting papers relating to SLAM/Robotics domain, including papers, videos, codes, and related websites",
@@ -5465,10 +5476,10 @@
       "language": null,
       "license": null,
       "last_commit": "2026-11-26T07:26:50Z",
-      "open_issues": 0,
+      "open_issues": 2,
       "owner": "3D-Vision-World",
       "repo": "awesome-NeRF-and-3DGS-SLAM",
-      "stars": 2166,
+      "stars": 2167,
       "topics": [
         "3dgs",
         "awesome",
