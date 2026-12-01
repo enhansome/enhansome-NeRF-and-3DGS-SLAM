@@ -67,7 +67,7 @@
             "open_issues": 126,
             "owner": "hbb1",
             "repo": "2d-gaussian-splatting",
-            "stars": 3344,
+            "stars": 3345,
             "topics": [
               "gaussian-splatting",
               "novel-view-synthesis",
@@ -92,7 +92,7 @@
             "open_issues": 33,
             "owner": "autonomousvision",
             "repo": "mip-splatting",
-            "stars": 1491,
+            "stars": 1493,
             "topics": [
               "3d-reconstruction",
               "anti-aliasing",
@@ -119,7 +119,7 @@
             "open_issues": 72,
             "owner": "Xharlie",
             "repo": "pointnerf",
-            "stars": 1151,
+            "stars": 1150,
             "topics": [
               "3d",
               "3d-reconstruction",
@@ -353,7 +353,7 @@
             "open_issues": 2,
             "owner": "zubair-irshad",
             "repo": "Awesome-Implicit-NeRF-Robotics",
-            "stars": 1570,
+            "stars": 1569,
             "topics": [
               "3d-computer-vision",
               "6d-pose-estimation",
@@ -390,7 +390,7 @@
             "open_issues": 1,
             "owner": "dtc111111",
             "repo": "awesome-representation-for-robotics",
-            "stars": 472,
+            "stars": 471,
             "topics": []
           },
           "first_seen": "2026-08-28T06:57:01.585Z"
@@ -509,7 +509,7 @@
         },
         {
           "node_type": "item",
-          "title": "SLAM&Render: A Benchmark for the Intersection Between Neural Rendering, Gaussian Splatting and SLAM, arXiv, 2025.[Paper",
+          "title": "SLAM&Render: A Benchmark for the Intersection Between Neural Rendering, Gaussian Splatting and SLAM, IROS, 2025.[Paper",
           "description": "] [Website] [Code]",
           "children": [],
           "repo_info": {
@@ -549,10 +549,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2023-10-04T11:35:56Z",
-                "open_issues": 66,
+                "open_issues": 65,
                 "owner": "zju3dv",
                 "repo": "NeuralRecon",
-                "stars": 2291,
+                "stars": 2290,
                 "topics": [
                   "3d-reconstruction",
                   "3d-vision"
@@ -1201,7 +1201,7 @@
                 "open_issues": 0,
                 "owner": "HannahHaensen",
                 "repo": "DynaMoN",
-                "stars": 30,
+                "stars": 31,
                 "topics": [
                   "bonn-rgbd",
                   "camera",
@@ -1733,7 +1733,7 @@
                 "open_issues": 3,
                 "owner": "PRBonn",
                 "repo": "PIN_SLAM",
-                "stars": 638,
+                "stars": 639,
                 "topics": [
                   "3d-mapping",
                   "implicit-neural-representation",
@@ -2110,7 +2110,7 @@
                 "open_issues": 101,
                 "owner": "muskie82",
                 "repo": "MonoGS",
-                "stars": 2199,
+                "stars": 2200,
                 "topics": [
                   "computer-vision",
                   "cvpr2024",
@@ -2248,7 +2248,7 @@
                 "open_issues": 13,
                 "owner": "MisEty",
                 "repo": "RTG-SLAM",
-                "stars": 516,
+                "stars": 517,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2297,7 +2297,7 @@
                 "open_issues": 0,
                 "owner": "GradientSpaces",
                 "repo": "LoopSplat",
-                "stars": 403,
+                "stars": 404,
                 "topics": [
                   "3dgs",
                   "3dgs-slam",
@@ -2352,7 +2352,7 @@
                 "open_issues": 5,
                 "owner": "Fudan-MAGIC-Lab",
                 "repo": "VINGS-Mono",
-                "stars": 308,
+                "stars": 309,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2457,7 +2457,7 @@
                 "open_issues": 4,
                 "owner": "yanyan-li",
                 "repo": "4DGS-SLAM",
-                "stars": 208,
+                "stars": 209,
                 "topics": [
                   "dynamic-slam",
                   "gaussian-splatting-slam"
@@ -2891,7 +2891,7 @@
                 "open_issues": 0,
                 "owner": "wangyr22",
                 "repo": "DepthGS",
-                "stars": 59,
+                "stars": 60,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3382,7 +3382,7 @@
                 "open_issues": 1,
                 "owner": "wangys16",
                 "repo": "Flow4DGS-SLAM",
-                "stars": 88,
+                "stars": 89,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3750,6 +3750,27 @@
                 ]
               },
               "first_seen": "2026-11-24T06:58:20.127Z"
+            },
+            {
+              "node_type": "item",
+              "title": "PI-EAT-SLAM: Physics-Informed Edge-Aware Thermal Gaussian Splatting SLAM, IROS, 2026. [Paper",
+              "description": "] [Code] [Website]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1286666065,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-30T07:43:09Z",
+                "open_issues": 0,
+                "owner": "pi-eat-slam",
+                "repo": "PI-EAT-SLAM",
+                "stars": 0,
+                "topics": []
+              },
+              "first_seen": "2026-12-01T11:54:08.391Z"
             }
           ],
           "description": null,
@@ -3795,7 +3816,7 @@
                 "open_issues": 8,
                 "owner": "HKUST-Aerial-Robotics",
                 "repo": "GS-LIVO",
-                "stars": 518,
+                "stars": 519,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3967,7 +3988,7 @@
                 "open_issues": 0,
                 "owner": "VladimirYugay",
                 "repo": "GaME",
-                "stars": 61,
+                "stars": 62,
                 "topics": [
                   "3d-reconstruction",
                   "computer-vision",
@@ -4194,7 +4215,7 @@
                 "open_issues": 0,
                 "owner": "lemonci",
                 "repo": "coko-slam",
-                "stars": 12,
+                "stars": 13,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -4466,7 +4487,7 @@
                 "open_issues": 7,
                 "owner": "yenchenlin",
                 "repo": "nerf-supervision-public",
-                "stars": 206,
+                "stars": 205,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -4540,7 +4561,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2024-09-06T18:51:40Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "UT-Austin-RPL",
                 "repo": "GIGA",
                 "stars": 161,
@@ -4696,6 +4717,30 @@
           "children": [
             {
               "node_type": "item",
+              "title": "FisherRF: Active View Selection and Mapping with Radiance Fields Using Fisher Information, ECCV, 2024. [Paper",
+              "description": "] [Code] [Website]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[ECCV'24] FisherRF: Active View Selection and Uncertainty Quantification for Radiance Fields using Fisher Information",
+                "homepage": "https://jiangwenpl.github.io/FisherRF/",
+                "id": 724695779,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2025-05-23T19:44:27Z",
+                "open_issues": 11,
+                "owner": "JiangWenPL",
+                "repo": "FisherRF",
+                "stars": 223,
+                "topics": [
+                  "3dgs",
+                  "eccv2024"
+                ]
+              },
+              "first_seen": "2026-08-28T06:57:01.585Z"
+            },
+            {
+              "node_type": "item",
               "title": "GaussNav: Gaussian Splatting for Visual Navigation, TPAMI, 2025. [Paper",
               "description": "] [Code] [Website]",
               "children": [],
@@ -4715,30 +4760,6 @@
                   "3dgs",
                   "gaussiansplatting",
                   "navigation"
-                ]
-              },
-              "first_seen": "2026-08-28T06:57:01.585Z"
-            },
-            {
-              "node_type": "item",
-              "title": "FisherRF: Active View Selection and Mapping with Radiance Fields Using Fisher Information, ECCV, 2024. [Paper",
-              "description": "] [Code] [Website]",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "[ECCV'24] FisherRF: Active View Selection and Uncertainty Quantification for Radiance Fields using Fisher Information",
-                "homepage": "https://jiangwenpl.github.io/FisherRF/",
-                "id": 724695779,
-                "language": "Python",
-                "license": "NOASSERTION",
-                "last_commit": "2025-05-23T19:44:27Z",
-                "open_issues": 11,
-                "owner": "JiangWenPL",
-                "repo": "FisherRF",
-                "stars": 221,
-                "topics": [
-                  "3dgs",
-                  "eccv2024"
                 ]
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -5013,7 +5034,7 @@
                 "open_issues": 5,
                 "owner": "chengine",
                 "repo": "safer-splat",
-                "stars": 51,
+                "stars": 52,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -5271,7 +5292,7 @@
             {
               "node_type": "item",
               "title": "STDLoc: From Sparse to Dense: Camera Relocalization with Scene-Specific Detector from Feature Gaussian Splatting, CVPR, 2025. [Paper",
-              "description": "][Website] [Code]",
+              "description": "] [Website] [Code]",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -5452,7 +5473,7 @@
                 "open_issues": 19,
                 "owner": "hku-mars",
                 "repo": "GS-SDF",
-                "stars": 552,
+                "stars": 553,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -5467,7 +5488,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:17:07.383Z",
+    "last_updated": "2026-12-01T11:54:08.391Z",
     "original_repository_info": {
       "archived": false,
       "description": "A comprehensive list of Implicit Representations, NeRF and 3D Gaussian Splatting papers relating to SLAM/Robotics domain, including papers, videos, codes, and related websites",
@@ -5475,7 +5496,7 @@
       "id": 575786486,
       "language": null,
       "license": null,
-      "last_commit": "2026-11-29T12:45:58Z",
+      "last_commit": "2026-11-30T09:55:41Z",
       "open_issues": 0,
       "owner": "3D-Vision-World",
       "repo": "awesome-NeRF-and-3DGS-SLAM",
@@ -5491,7 +5512,7 @@
         "vslam"
       ]
     },
-    "original_repository_sha": "7f4756a34aa235603541b4c4f641eea4ab20d0df",
+    "original_repository_sha": "14593556abee5eda5dc14f30e29e4f638a0ab4df",
     "enhanced_repository": "enhansome/enhansome-NeRF-and-3DGS-SLAM",
     "enhanced_repository_description": null,
     "title": "awesome-NeRF-and-3DGS-SLAM with stars"
