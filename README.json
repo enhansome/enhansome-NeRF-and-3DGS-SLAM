@@ -19,7 +19,7 @@
             "open_issues": 124,
             "owner": "bmild",
             "repo": "nerf",
-            "stars": 10956,
+            "stars": 10957,
             "topics": [
               "nerf",
               "neural-radiance-fields"
@@ -182,7 +182,7 @@
             "open_issues": 13,
             "owner": "half-potato",
             "repo": "ever_training",
-            "stars": 310,
+            "stars": 311,
             "topics": []
           },
           "first_seen": "2026-08-28T06:57:01.585Z"
@@ -353,7 +353,7 @@
             "open_issues": 2,
             "owner": "zubair-irshad",
             "repo": "Awesome-Implicit-NeRF-Robotics",
-            "stars": 1569,
+            "stars": 1570,
             "topics": [
               "3d-computer-vision",
               "6d-pose-estimation",
@@ -1628,6 +1628,27 @@
             },
             {
               "node_type": "item",
+              "title": "KN-LIO: Kinematics and Neural Field Coupled LiDAR-Inertial Odometry, TIP, 2026. [Paper",
+              "description": "peterWon/KN-LIO",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Codes of our paper \"KN-LIO: Kinematics and Neural Field Coupled LiDAR-Inertial Odometry\" (IEEE TIP 2026)",
+                "homepage": null,
+                "id": 1378060791,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-10-09T01:20:36Z",
+                "open_issues": 0,
+                "owner": "peterWon",
+                "repo": "KN-LIO",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2026-10-09T02:57:23.057Z"
+            },
+            {
+              "node_type": "item",
               "title": "CHOW-SLAM: Compact Hybrid Representation with Complementary Overlap Window Optimization for RGB-D SLAM, arXiv, 2026. [Paper",
               "description": "jinjidexiaohuoban/CHOW-SLAM",
               "children": [],
@@ -1646,27 +1667,6 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
-            },
-            {
-              "node_type": "item",
-              "title": "KN-LIO: Kinematics and Neural Field Coupled LiDAR-Inertial Odometry, TIP, 2026. [Paper",
-              "description": "peterWon/KN-LIO",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Codes of our paper \"KN-LIO: Kinematics and Neural Field Coupled LiDAR-Inertial Odometry\" (IEEE TIP 2026)",
-                "homepage": null,
-                "id": 1378060791,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2026-10-09T01:20:36Z",
-                "open_issues": 0,
-                "owner": "peterWon",
-                "repo": "KN-LIO",
-                "stars": 2,
-                "topics": []
-              },
-              "first_seen": "2026-10-09T02:57:23.057Z"
             },
             {
               "node_type": "item",
@@ -2110,7 +2110,7 @@
                 "open_issues": 101,
                 "owner": "muskie82",
                 "repo": "MonoGS",
-                "stars": 2200,
+                "stars": 2199,
                 "topics": [
                   "computer-vision",
                   "cvpr2024",
@@ -2373,7 +2373,7 @@
                 "open_issues": 18,
                 "owner": "Willyzw",
                 "repo": "HI-SLAM2",
-                "stars": 276,
+                "stars": 277,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2776,7 +2776,7 @@
                 "open_issues": 4,
                 "owner": "BlarkLee",
                 "repo": "DynaGSLAM_official",
-                "stars": 77,
+                "stars": 79,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3767,7 +3767,7 @@
                 "open_issues": 0,
                 "owner": "pi-eat-slam",
                 "repo": "PI-EAT-SLAM",
-                "stars": 0,
+                "stars": 1,
                 "topics": []
               },
               "first_seen": "2026-12-01T11:54:08.391Z"
@@ -3988,7 +3988,7 @@
                 "open_issues": 0,
                 "owner": "VladimirYugay",
                 "repo": "GaME",
-                "stars": 62,
+                "stars": 63,
                 "topics": [
                   "3d-reconstruction",
                   "computer-vision",
@@ -4152,7 +4152,7 @@
                 "open_issues": 0,
                 "owner": "edward62740",
                 "repo": "Facet-SLAM",
-                "stars": 19,
+                "stars": 20,
                 "topics": []
               },
               "first_seen": "2026-11-20T04:00:11.252Z"
@@ -4564,7 +4564,7 @@
                 "open_issues": 5,
                 "owner": "UT-Austin-RPL",
                 "repo": "GIGA",
-                "stars": 161,
+                "stars": 162,
                 "topics": [
                   "3d-reconstruction",
                   "affordance",
@@ -4613,7 +4613,7 @@
                 "open_issues": 5,
                 "owner": "UT-Austin-RPL",
                 "repo": "Ditto",
-                "stars": 130,
+                "stars": 131,
                 "topics": [
                   "3d-reconstruction",
                   "computer-vision",
@@ -4852,7 +4852,7 @@
                 "open_issues": 0,
                 "owner": "dmar-bonn",
                 "repo": "active-gs",
-                "stars": 162,
+                "stars": 163,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -5488,7 +5488,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:54:08.391Z",
+    "last_updated": "2026-12-02T18:15:49.271Z",
     "original_repository_info": {
       "archived": false,
       "description": "A comprehensive list of Implicit Representations, NeRF and 3D Gaussian Splatting papers relating to SLAM/Robotics domain, including papers, videos, codes, and related websites",
@@ -5496,7 +5496,7 @@
       "id": 575786486,
       "language": null,
       "license": null,
-      "last_commit": "2026-11-30T09:55:41Z",
+      "last_commit": "2026-12-01T12:19:18Z",
       "open_issues": 0,
       "owner": "3D-Vision-World",
       "repo": "awesome-NeRF-and-3DGS-SLAM",
@@ -5512,7 +5512,7 @@
         "vslam"
       ]
     },
-    "original_repository_sha": "14593556abee5eda5dc14f30e29e4f638a0ab4df",
+    "original_repository_sha": "46446913f78c1d63b8bae41eda634c4776684ad4",
     "enhanced_repository": "enhansome/enhansome-NeRF-and-3DGS-SLAM",
     "enhanced_repository_description": null,
     "title": "awesome-NeRF-and-3DGS-SLAM with stars"
