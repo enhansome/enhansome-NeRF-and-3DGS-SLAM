@@ -19,7 +19,7 @@
             "open_issues": 124,
             "owner": "bmild",
             "repo": "nerf",
-            "stars": 10957,
+            "stars": 10964,
             "topics": [
               "nerf",
               "neural-radiance-fields"
@@ -43,7 +43,7 @@
             "open_issues": 105,
             "owner": "google-research",
             "repo": "multinerf",
-            "stars": 3801,
+            "stars": 3798,
             "topics": [
               "nerf",
               "neural-radiance-fields"
@@ -67,7 +67,7 @@
             "open_issues": 126,
             "owner": "hbb1",
             "repo": "2d-gaussian-splatting",
-            "stars": 3345,
+            "stars": 3375,
             "topics": [
               "gaussian-splatting",
               "novel-view-synthesis",
@@ -89,10 +89,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2024-12-17T10:42:50Z",
-            "open_issues": 33,
+            "open_issues": 34,
             "owner": "autonomousvision",
             "repo": "mip-splatting",
-            "stars": 1493,
+            "stars": 1500,
             "topics": [
               "3d-reconstruction",
               "anti-aliasing",
@@ -119,7 +119,7 @@
             "open_issues": 72,
             "owner": "Xharlie",
             "repo": "pointnerf",
-            "stars": 1150,
+            "stars": 1149,
             "topics": [
               "3d",
               "3d-reconstruction",
@@ -182,7 +182,7 @@
             "open_issues": 13,
             "owner": "half-potato",
             "repo": "ever_training",
-            "stars": 311,
+            "stars": 312,
             "topics": []
           },
           "first_seen": "2026-08-28T06:57:01.585Z"
@@ -245,7 +245,7 @@
             "open_issues": 10,
             "owner": "zubair-irshad",
             "repo": "shapo",
-            "stars": 197,
+            "stars": 198,
             "topics": [
               "3d-computer-vision",
               "3d-detection",
@@ -353,7 +353,7 @@
             "open_issues": 2,
             "owner": "zubair-irshad",
             "repo": "Awesome-Implicit-NeRF-Robotics",
-            "stars": 1570,
+            "stars": 1572,
             "topics": [
               "3d-computer-vision",
               "6d-pose-estimation",
@@ -411,7 +411,7 @@
             "open_issues": 2,
             "owner": "zstsandy",
             "repo": "Awesome-3D-Gaussian-Splatting-in-Robotics",
-            "stars": 127,
+            "stars": 129,
             "topics": []
           },
           "first_seen": "2026-08-28T06:57:01.585Z"
@@ -491,9 +491,9 @@
             "description": "The NeRF and Gaussian Splatting SLAM in the Wild Benchmark",
             "homepage": null,
             "id": 892564364,
-            "language": "Shell",
+            "language": "Python",
             "license": null,
-            "last_commit": "2025-06-30T14:08:24Z",
+            "last_commit": "2026-12-09T12:36:47Z",
             "open_issues": 0,
             "owner": "iis-esslingen",
             "repo": "nerf-3dgs-benchmark",
@@ -602,7 +602,7 @@
                 "open_issues": 9,
                 "owner": "cvg",
                 "repo": "nice-slam",
-                "stars": 1600,
+                "stars": 1598,
                 "topics": [
                   "3d-reconstruction",
                   "deep-learning",
@@ -632,7 +632,7 @@
                 "open_issues": 62,
                 "owner": "ToniRV",
                 "repo": "NeRF-SLAM",
-                "stars": 1266,
+                "stars": 1264,
                 "topics": [
                   "nerf",
                   "slam"
@@ -677,7 +677,7 @@
                 "open_issues": 6,
                 "owner": "facebookresearch",
                 "repo": "iSDF",
-                "stars": 450,
+                "stars": 448,
                 "topics": [
                   "implicit-neural-representation",
                   "mapping",
@@ -706,7 +706,7 @@
                 "open_issues": 17,
                 "owner": "youmi-zym",
                 "repo": "GO-SLAM",
-                "stars": 442,
+                "stars": 443,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -727,7 +727,7 @@
                 "open_issues": 0,
                 "owner": "kxhit",
                 "repo": "vMAP",
-                "stars": 372,
+                "stars": 373,
                 "topics": [
                   "3d-reconstruction",
                   "cvpr2023",
@@ -802,7 +802,7 @@
                 "open_issues": 4,
                 "owner": "DrLi-Ming",
                 "repo": "DDN-SLAM",
-                "stars": 204,
+                "stars": 203,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -865,7 +865,7 @@
                 "open_issues": 2,
                 "owner": "eriksandstroem",
                 "repo": "Loopy-SLAM",
-                "stars": 165,
+                "stars": 164,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -886,7 +886,7 @@
                 "open_issues": 3,
                 "owner": "KTH-RPL",
                 "repo": "neural_graph_mapping",
-                "stars": 153,
+                "stars": 154,
                 "topics": [
                   "loop-closure",
                   "mapping",
@@ -964,7 +964,7 @@
                 "open_issues": 2,
                 "owner": "XiaoHan-Git",
                 "repo": "RO-MAP",
-                "stars": 123,
+                "stars": 124,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -985,7 +985,7 @@
                 "open_issues": 0,
                 "owner": "Robotics-STAR-Lab",
                 "repo": "H3-Mapping",
-                "stars": 106,
+                "stars": 108,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -1403,7 +1403,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2023-09-10T02:24:01Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "NeuCV-IRMI",
                 "repo": "VPE-SLAM",
                 "stars": 6,
@@ -1659,7 +1659,7 @@
                 "id": 1318106397,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-07-31T08:34:55Z",
+                "last_commit": "2026-12-03T07:26:39Z",
                 "open_issues": 0,
                 "owner": "jinjidexiaohuoban",
                 "repo": "CHOW-SLAM",
@@ -1733,7 +1733,7 @@
                 "open_issues": 3,
                 "owner": "PRBonn",
                 "repo": "PIN_SLAM",
-                "stars": 639,
+                "stars": 645,
                 "topics": [
                   "3d-mapping",
                   "implicit-neural-representation",
@@ -1776,7 +1776,7 @@
                 "id": 537357189,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2024-01-05T14:02:10Z",
+                "last_commit": "2026-12-05T04:39:58Z",
                 "open_issues": 0,
                 "owner": "PRBonn",
                 "repo": "SHINE_mapping",
@@ -1826,7 +1826,7 @@
                 "open_issues": 5,
                 "owner": "PRBonn",
                 "repo": "ir-mcl",
-                "stars": 140,
+                "stars": 141,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -1952,9 +1952,9 @@
                 "description": "Probabilistic LIDAR NeRF Kodebase",
                 "homepage": null,
                 "id": 847837372,
-                "language": "Jupyter Notebook",
+                "language": "Python",
                 "license": "MIT",
-                "last_commit": "2024-11-24T20:49:39Z",
+                "last_commit": "2026-12-31T18:43:53Z",
                 "open_issues": 0,
                 "owner": "mcdermatt",
                 "repo": "PLINK",
@@ -1973,9 +1973,9 @@
                 "description": "Probabilistic LIDAR NeRF Kodebase",
                 "homepage": null,
                 "id": 847837372,
-                "language": "Jupyter Notebook",
+                "language": "Python",
                 "license": "MIT",
-                "last_commit": "2024-11-24T20:49:39Z",
+                "last_commit": "2026-12-31T18:43:53Z",
                 "open_issues": 0,
                 "owner": "mcdermatt",
                 "repo": "PLINK",
@@ -2025,7 +2025,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2025-07-22T08:44:44Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "tiev-tongji",
                 "repo": "UN3-Mapping",
                 "stars": 22,
@@ -2080,10 +2080,10 @@
                 "language": "Python",
                 "license": "BSD-3-Clause",
                 "last_commit": "2024-06-19T09:46:15Z",
-                "open_issues": 53,
+                "open_issues": 54,
                 "owner": "spla-tam",
                 "repo": "SplaTAM",
-                "stars": 2227,
+                "stars": 2231,
                 "topics": [
                   "computer-vision",
                   "cvpr2024",
@@ -2107,10 +2107,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2024-08-07T14:15:29Z",
-                "open_issues": 101,
+                "open_issues": 102,
                 "owner": "muskie82",
                 "repo": "MonoGS",
-                "stars": 2199,
+                "stars": 2201,
                 "topics": [
                   "computer-vision",
                   "cvpr2024",
@@ -2137,7 +2137,7 @@
                 "open_issues": 0,
                 "owner": "VladimirYugay",
                 "repo": "Gaussian-SLAM",
-                "stars": 1189,
+                "stars": 1191,
                 "topics": [
                   "3d-reconstruction",
                   "computer-vision",
@@ -2164,7 +2164,7 @@
                 "open_issues": 38,
                 "owner": "HuajianUP",
                 "repo": "Photo-SLAM",
-                "stars": 785,
+                "stars": 791,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2185,7 +2185,7 @@
                 "open_issues": 11,
                 "owner": "ShuhongLL",
                 "repo": "SGS-SLAM",
-                "stars": 761,
+                "stars": 760,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2206,7 +2206,7 @@
                 "open_issues": 9,
                 "owner": "GradientSpaces",
                 "repo": "WildGS-SLAM",
-                "stars": 662,
+                "stars": 664,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2248,7 +2248,7 @@
                 "open_issues": 13,
                 "owner": "MisEty",
                 "repo": "RTG-SLAM",
-                "stars": 517,
+                "stars": 515,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2269,7 +2269,7 @@
                 "open_issues": 3,
                 "owner": "ChenHoy",
                 "repo": "DROID-Splat",
-                "stars": 422,
+                "stars": 424,
                 "topics": [
                   "3d-reconstruction",
                   "computer-vision",
@@ -2297,7 +2297,7 @@
                 "open_issues": 0,
                 "owner": "GradientSpaces",
                 "repo": "LoopSplat",
-                "stars": 404,
+                "stars": 406,
                 "topics": [
                   "3dgs",
                   "3dgs-slam",
@@ -2352,7 +2352,7 @@
                 "open_issues": 5,
                 "owner": "Fudan-MAGIC-Lab",
                 "repo": "VINGS-Mono",
-                "stars": 309,
+                "stars": 310,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2373,7 +2373,7 @@
                 "open_issues": 18,
                 "owner": "Willyzw",
                 "repo": "HI-SLAM2",
-                "stars": 277,
+                "stars": 279,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2394,7 +2394,7 @@
                 "open_issues": 3,
                 "owner": "yanchi-3dv",
                 "repo": "diff-gaussian-rasterization-for-gsslam",
-                "stars": 268,
+                "stars": 267,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2415,7 +2415,7 @@
                 "open_issues": 7,
                 "owner": "ethz-mrl",
                 "repo": "GSFusion",
-                "stars": 239,
+                "stars": 240,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2436,7 +2436,7 @@
                 "open_issues": 11,
                 "owner": "leaner-forever",
                 "repo": "SEGS-SLAM",
-                "stars": 212,
+                "stars": 211,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2457,7 +2457,7 @@
                 "open_issues": 4,
                 "owner": "yanyan-li",
                 "repo": "4DGS-SLAM",
-                "stars": 209,
+                "stars": 210,
                 "topics": [
                   "dynamic-slam",
                   "gaussian-splatting-slam"
@@ -2478,7 +2478,7 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2025-05-27T21:34:56Z",
-                "open_issues": 5,
+                "open_issues": 6,
                 "owner": "muskie82",
                 "repo": "4dtam",
                 "stars": 183,
@@ -2526,7 +2526,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-05-28T08:32:40Z",
-                "open_issues": 3,
+                "open_issues": 4,
                 "owner": "gaus-slam",
                 "repo": "gaus-slam",
                 "stars": 165,
@@ -2592,7 +2592,7 @@
                 "open_issues": 1,
                 "owner": "hjr37",
                 "repo": "CG-SLAM",
-                "stars": 125,
+                "stars": 124,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2659,7 +2659,7 @@
                 "open_issues": 5,
                 "owner": "Loping151",
                 "repo": "EndoGSLAM",
-                "stars": 93,
+                "stars": 94,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2677,10 +2677,10 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2026-11-26T04:45:10Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "Lab-of-AI-and-Robotics",
                 "repo": "LEGO-SLAM",
-                "stars": 90,
+                "stars": 91,
                 "topics": [
                   "3d-reconstruction",
                   "3dgs",
@@ -2717,27 +2717,6 @@
             },
             {
               "node_type": "item",
-              "title": "SemGauss-SLAM: Dense Semantic Gaussian Splatting SLAM, IROS, 2025. [Paper",
-              "description": "IRMVLab/SemGauss-SLAM",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "[IROS 2025] SemGauss-SLAM: Dense Semantic Gaussian Splatting SLAM",
-                "homepage": null,
-                "id": 873359232,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-03-30T02:31:20Z",
-                "open_issues": 4,
-                "owner": "IRMVLab",
-                "repo": "SemGauss-SLAM",
-                "stars": 82,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T06:57:01.585Z"
-            },
-            {
-              "node_type": "item",
               "title": "CaRtGS: Computational Alignment for Real-Time Gaussian Splatting SLAM, RAL, 2025. [Paper",
               "description": "] [Code] [Website]",
               "children": [],
@@ -2752,11 +2731,32 @@
                 "open_issues": 1,
                 "owner": "DapengFeng",
                 "repo": "cartgs",
-                "stars": 82,
+                "stars": 84,
                 "topics": [
                   "3dgs",
                   "3dgs-slam"
                 ]
+              },
+              "first_seen": "2026-08-28T06:57:01.585Z"
+            },
+            {
+              "node_type": "item",
+              "title": "SemGauss-SLAM: Dense Semantic Gaussian Splatting SLAM, IROS, 2025. [Paper",
+              "description": "IRMVLab/SemGauss-SLAM",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[IROS 2025] SemGauss-SLAM: Dense Semantic Gaussian Splatting SLAM",
+                "homepage": null,
+                "id": 873359232,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-03-30T02:31:20Z",
+                "open_issues": 4,
+                "owner": "IRMVLab",
+                "repo": "SemGauss-SLAM",
+                "stars": 83,
+                "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
             },
@@ -2776,7 +2776,7 @@
                 "open_issues": 4,
                 "owner": "BlarkLee",
                 "repo": "DynaGSLAM_official",
-                "stars": 79,
+                "stars": 80,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2804,37 +2804,6 @@
             },
             {
               "node_type": "item",
-              "title": "Online Language Splatting, arXiv, 2025. [Paper",
-              "description": "] [Website] [Code]",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "[ICCV 2025] Official Implementation of \"Online Language Splatting\"",
-                "homepage": "https://saimouli.github.io/onlineLang/",
-                "id": 945512299,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-01-06T21:00:02Z",
-                "open_issues": 1,
-                "owner": "rpng",
-                "repo": "online_lang_splatting",
-                "stars": 69,
-                "topics": [
-                  "3d-mapping",
-                  "dense-realtime-clip",
-                  "gaussian-splatting",
-                  "language-mapping",
-                  "online-compression",
-                  "online-vae-learning",
-                  "open-vocabulary-interaction",
-                  "physical-memory",
-                  "slam"
-                ]
-              },
-              "first_seen": "2026-08-28T06:57:01.585Z"
-            },
-            {
-              "node_type": "item",
               "title": "DGS-SLAM: Gaussian Splatting SLAM in Dynamic Environment, ICRA, 2025. [Paper",
               "description": "kmk97/DGS-SLAM",
               "children": [],
@@ -2856,6 +2825,37 @@
             },
             {
               "node_type": "item",
+              "title": "Online Language Splatting, arXiv, 2025. [Paper",
+              "description": "] [Website] [Code]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[ICCV 2025] Official Implementation of \"Online Language Splatting\"",
+                "homepage": "https://saimouli.github.io/onlineLang/",
+                "id": 945512299,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-01-06T21:00:02Z",
+                "open_issues": 1,
+                "owner": "rpng",
+                "repo": "online_lang_splatting",
+                "stars": 68,
+                "topics": [
+                  "3d-mapping",
+                  "dense-realtime-clip",
+                  "gaussian-splatting",
+                  "language-mapping",
+                  "online-compression",
+                  "online-vae-learning",
+                  "open-vocabulary-interaction",
+                  "physical-memory",
+                  "slam"
+                ]
+              },
+              "first_seen": "2026-08-28T06:57:01.585Z"
+            },
+            {
+              "node_type": "item",
               "title": "GSORB-SLAM: Gaussian Splatting SLAM benefits from ORB features and Transmittance information, RAL, 2025. [Paper",
               "description": "] [Website] [Code]",
               "children": [],
@@ -2870,7 +2870,7 @@
                 "open_issues": 1,
                 "owner": "Aczheng-cai",
                 "repo": "GSORB-SLAM",
-                "stars": 60,
+                "stars": 61,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -2928,8 +2928,8 @@
                 "homepage": null,
                 "id": 857966329,
                 "language": "Python",
-                "license": null,
-                "last_commit": "2025-03-03T08:34:21Z",
+                "license": "MIT",
+                "last_commit": "2026-12-29T01:37:07Z",
                 "open_issues": 8,
                 "owner": "lastbasket",
                 "repo": "Endo-2DTAM",
@@ -3018,10 +3018,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-04-29T12:11:06Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "AIRLab-POLIMI",
                 "repo": "agri-gs-slam",
-                "stars": 40,
+                "stars": 43,
                 "topics": [
                   "3d-reconstruction",
                   "agriculture",
@@ -3073,7 +3073,7 @@
                 "open_issues": 0,
                 "owner": "leggedrobotics",
                 "repo": "DiskChunGS",
-                "stars": 31,
+                "stars": 34,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3091,7 +3091,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2024-11-27T16:48:59Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "mit-lean",
                 "repo": "gevo",
                 "stars": 28,
@@ -3143,27 +3143,6 @@
             },
             {
               "node_type": "item",
-              "title": "Compact 3D Gaussian Splatting For Dense Visual SLAM, arXiv, 2024. [Paper",
-              "description": "dtc111111/VCGS-SLAM",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "IJCV 2026  Compact GS-SLAM",
-                "homepage": null,
-                "id": 809377442,
-                "language": "C++",
-                "license": "MIT",
-                "last_commit": "2025-09-27T08:11:19Z",
-                "open_issues": 0,
-                "owner": "dtc111111",
-                "repo": "VCGS-SLAM",
-                "stars": 25,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T06:57:01.585Z"
-            },
-            {
-              "node_type": "item",
               "title": "PanoSLAM: Panoptic 3D Scene Reconstruction via Gaussian SLAM, arXiv, 2025. [Paper",
               "description": "runnanchen/PanoSLAM",
               "children": [],
@@ -3199,7 +3178,7 @@
                 "open_issues": 2,
                 "owner": "Titrom025",
                 "repo": "LEG-SLAM",
-                "stars": 14,
+                "stars": 13,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3288,7 +3267,7 @@
                 "open_issues": 0,
                 "owner": "DrLi-Ming",
                 "repo": "DenseSplat",
-                "stars": 9,
+                "stars": 10,
                 "topics": [
                   "3d-gaussian-splatting",
                   "neural-radiance-field",
@@ -3382,28 +3361,7 @@
                 "open_issues": 1,
                 "owner": "wangys16",
                 "repo": "Flow4DGS-SLAM",
-                "stars": 89,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T06:57:01.585Z"
-            },
-            {
-              "node_type": "item",
-              "title": "DOG-SLAM: Dynamic Object-level SLAM via Tightly Coupling 3D Gaussian Splatting, RAL, 2025. [Paper",
-              "description": "] [[Code(https://github.com/NKU-MobFly-Robotics/DOGL-SLAM)]",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "[RA-L 2026] DOGL-SLAM: Dynamic Object-Level SLAM via Joint Gaussian-Landmark Tracking",
-                "homepage": null,
-                "id": 943117012,
-                "language": "Dockerfile",
-                "license": null,
-                "last_commit": "2026-02-02T14:33:49Z",
-                "open_issues": 0,
-                "owner": "NKU-MobFly-Robotics",
-                "repo": "DOGL-SLAM",
-                "stars": 24,
+                "stars": 91,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3424,6 +3382,27 @@
                 "open_issues": 0,
                 "owner": "url-kaist",
                 "repo": "gaussianflow-slam",
+                "stars": 49,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T06:57:01.585Z"
+            },
+            {
+              "node_type": "item",
+              "title": "DOG-SLAM: Dynamic Object-level SLAM via Tightly Coupling 3D Gaussian Splatting, RAL, 2025. [Paper",
+              "description": "] [[Code(https://github.com/NKU-MobFly-Robotics/DOGL-SLAM)]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[RA-L 2026] DOGL-SLAM: Dynamic Object-Level SLAM via Joint Gaussian-Landmark Tracking",
+                "homepage": null,
+                "id": 943117012,
+                "language": "Dockerfile",
+                "license": null,
+                "last_commit": "2026-02-02T14:33:49Z",
+                "open_issues": 0,
+                "owner": "NKU-MobFly-Robotics",
+                "repo": "DOGL-SLAM",
                 "stars": 24,
                 "topics": []
               },
@@ -3460,27 +3439,6 @@
             },
             {
               "node_type": "item",
-              "title": "DQO-MAP: Real-Time Object-Level SLAM with Dual Quadrics and Gaussians, RAL, 2025. [Paper",
-              "description": "LiHaoy-ux/DQO-MAP",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "DQO-MAP: Real-Time Object-Level SLAM via Dual Quadrics and Gaussians",
-                "homepage": null,
-                "id": 941117544,
-                "language": "Python",
-                "license": "GPL-3.0",
-                "last_commit": "2025-09-17T13:01:30Z",
-                "open_issues": 1,
-                "owner": "LiHaoy-ux",
-                "repo": "DQO-MAP",
-                "stars": 18,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T06:57:01.585Z"
-            },
-            {
-              "node_type": "item",
               "title": "Robust and Efficient Monocular 3D Gaussian SLAM for Kilometer-Scale Outdoor Scenes, ECCV, 2026. [Paper",
               "description": "] [Website] [Code]",
               "children": [],
@@ -3495,10 +3453,31 @@
                 "open_issues": 0,
                 "owner": "3DAgentWorld",
                 "repo": "KiloGS-SLAM",
-                "stars": 18,
+                "stars": 20,
                 "topics": []
               },
               "first_seen": "2026-10-09T02:57:23.057Z"
+            },
+            {
+              "node_type": "item",
+              "title": "DQO-MAP: Real-Time Object-Level SLAM with Dual Quadrics and Gaussians, RAL, 2025. [Paper",
+              "description": "LiHaoy-ux/DQO-MAP",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "DQO-MAP: Real-Time Object-Level SLAM via Dual Quadrics and Gaussians",
+                "homepage": null,
+                "id": 941117544,
+                "language": "Python",
+                "license": "GPL-3.0",
+                "last_commit": "2025-09-17T13:01:30Z",
+                "open_issues": 1,
+                "owner": "LiHaoy-ux",
+                "repo": "DQO-MAP",
+                "stars": 19,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T06:57:01.585Z"
             },
             {
               "node_type": "item",
@@ -3513,10 +3492,10 @@
                 "language": "Python",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-09-14T04:35:35Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "UMN-ZhaoLab",
                 "repo": "Pocket-SLAM",
-                "stars": 16,
+                "stars": 17,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3537,28 +3516,7 @@
                 "open_issues": 0,
                 "owner": "00Haocheng",
                 "repo": "RGD-SLAM",
-                "stars": 15,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T06:57:01.585Z"
-            },
-            {
-              "node_type": "item",
-              "title": "TVG-SLAM: Robust Gaussian Splatting SLAM With Tri-View Geometric Constraints, RAL, 2025. [Paper",
-              "description": "MagicTZ/TVG-SLAM",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "The official implementation of \"TVG-SLAM: Robust Gaussian Splatting SLAM with Tri-view Geometric Constraints\"",
-                "homepage": null,
-                "id": 1104280123,
-                "language": null,
-                "license": null,
-                "last_commit": "2026-02-23T05:40:04Z",
-                "open_issues": 0,
-                "owner": "MagicTZ",
-                "repo": "TVG-SLAM",
-                "stars": 12,
+                "stars": 16,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3595,6 +3553,27 @@
             },
             {
               "node_type": "item",
+              "title": "TVG-SLAM: Robust Gaussian Splatting SLAM With Tri-View Geometric Constraints, RAL, 2025. [Paper",
+              "description": "MagicTZ/TVG-SLAM",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The official implementation of \"TVG-SLAM: Robust Gaussian Splatting SLAM with Tri-view Geometric Constraints\"",
+                "homepage": null,
+                "id": 1104280123,
+                "language": null,
+                "license": null,
+                "last_commit": "2026-02-23T05:40:04Z",
+                "open_issues": 0,
+                "owner": "MagicTZ",
+                "repo": "TVG-SLAM",
+                "stars": 11,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T06:57:01.585Z"
+            },
+            {
+              "node_type": "item",
               "title": "GLAM-SLAM: Real-time Gaussian Large-scale Mapping via Flow Densification and Spatial Decomposition, IROS, 2026. [Paper",
               "description": "] [Website] [Code]",
               "children": [],
@@ -3609,7 +3588,7 @@
                 "open_issues": 0,
                 "owner": "pmermigkas",
                 "repo": "GLAM-SLAM",
-                "stars": 10,
+                "stars": 11,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3668,7 +3647,7 @@
                 "id": 1005924881,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-10-08T14:14:16Z",
+                "last_commit": "2026-12-21T07:02:28Z",
                 "open_issues": 0,
                 "owner": "Able1231",
                 "repo": "Geo2DGS-SLAM",
@@ -3697,6 +3676,74 @@
                 "topics": []
               },
               "first_seen": "2026-10-09T02:57:23.057Z"
+            },
+            {
+              "node_type": "item",
+              "title": "PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes, arXiv, 2026. [Paper",
+              "description": "] [Code] [Website]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Official implementation of \"PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes\"",
+                "homepage": null,
+                "id": 1479120879,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-12-06T12:08:05Z",
+                "open_issues": 0,
+                "owner": "Lab-of-AI-and-Robotics",
+                "repo": "PhysMap",
+                "stars": 9,
+                "topics": [
+                  "gaussian-splatting",
+                  "physical-properties",
+                  "physics-simulation",
+                  "slam"
+                ]
+              },
+              "first_seen": "2027-01-02T03:34:03.215Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes, arXiv, 2026. [Paper",
+              "description": "iit-DLSLab/CR-GS-SLAM",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1482369679,
+                "language": null,
+                "license": null,
+                "last_commit": "2026-12-04T11:17:22Z",
+                "open_issues": 0,
+                "owner": "iit-DLSLab",
+                "repo": "CR-GS-SLAM",
+                "stars": 8,
+                "topics": []
+              },
+              "first_seen": "2027-01-02T03:34:03.215Z"
+            },
+            {
+              "node_type": "item",
+              "title": "PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams, AAAI, 2027. [Paper",
+              "description": "] [Website] [Code]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1486546264,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-13T11:49:51Z",
+                "open_issues": 0,
+                "owner": "WillLan",
+                "repo": "PanoGS-SLAM",
+                "stars": 6,
+                "topics": []
+              },
+              "first_seen": "2027-01-02T03:34:03.215Z"
             },
             {
               "node_type": "item",
@@ -3735,7 +3782,7 @@
                 "open_issues": 0,
                 "owner": "jhakrraman",
                 "repo": "VCS-SLAM",
-                "stars": 1,
+                "stars": 2,
                 "topics": [
                   "consistent-slam",
                   "gaussian-splats",
@@ -3771,6 +3818,55 @@
                 "topics": []
               },
               "first_seen": "2026-12-01T11:54:08.391Z"
+            },
+            {
+              "node_type": "item",
+              "title": "EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination, arXiv, 2026. [Paper",
+              "description": "dtc111111/EventGS-SLAM",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1281174748,
+                "language": null,
+                "license": null,
+                "last_commit": "2026-12-21T03:19:41Z",
+                "open_issues": 0,
+                "owner": "dtc111111",
+                "repo": "EventGS-SLAM",
+                "stars": 0,
+                "topics": []
+              },
+              "first_seen": "2027-01-02T03:34:03.215Z"
+            },
+            {
+              "node_type": "item",
+              "title": "RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations, arXiv, 2026. [Paper",
+              "description": "] [Website] [Code]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[AAAI'27] RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations",
+                "homepage": "https://machineperceptionlab.github.io/FlowPlanar-SLAM-Project/",
+                "id": 1482636797,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-06T21:53:58Z",
+                "open_issues": 0,
+                "owner": "pengchongH",
+                "repo": "FlowPlanar-SLAM",
+                "stars": 0,
+                "topics": [
+                  "2dgs",
+                  "3d-reconstruction",
+                  "3dgs",
+                  "3dgs-slam",
+                  "robotics",
+                  "slam"
+                ]
+              },
+              "first_seen": "2027-01-02T03:34:03.215Z"
             }
           ],
           "description": null,
@@ -3795,7 +3891,7 @@
                 "open_issues": 38,
                 "owner": "APRIL-ZJU",
                 "repo": "Gaussian-LIC",
-                "stars": 696,
+                "stars": 729,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3811,12 +3907,12 @@
                 "homepage": null,
                 "id": 916656051,
                 "language": "C++",
-                "license": null,
-                "last_commit": "2026-04-27T08:28:28Z",
-                "open_issues": 8,
+                "license": "GPL-2.0",
+                "last_commit": "2026-12-26T16:11:21Z",
+                "open_issues": 0,
                 "owner": "HKUST-Aerial-Robotics",
                 "repo": "GS-LIVO",
-                "stars": 519,
+                "stars": 531,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3858,7 +3954,7 @@
                 "open_issues": 6,
                 "owner": "PRBonn",
                 "repo": "PINGS",
-                "stars": 251,
+                "stars": 256,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3879,7 +3975,7 @@
                 "open_issues": 7,
                 "owner": "VITA-Group",
                 "repo": "MM3DGS-SLAM",
-                "stars": 219,
+                "stars": 218,
                 "topics": [
                   "gaussian-splatting",
                   "robotics",
@@ -3900,11 +3996,11 @@
                 "id": 993105835,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-10-30T23:24:47Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-05T04:37:23Z",
+                "open_issues": 1,
                 "owner": "PRBonn",
                 "repo": "2DGS-SLAM",
-                "stars": 194,
+                "stars": 198,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3943,7 +4039,7 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2025-06-20T07:11:46Z",
-                "open_issues": 7,
+                "open_issues": 6,
                 "owner": "dtc111111",
                 "repo": "vpgs-slam",
                 "stars": 116,
@@ -3967,7 +4063,7 @@
                 "open_issues": 0,
                 "owner": "Sage-PhysicalAI",
                 "repo": "M3",
-                "stars": 94,
+                "stars": 98,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -3988,7 +4084,7 @@
                 "open_issues": 0,
                 "owner": "VladimirYugay",
                 "repo": "GaME",
-                "stars": 63,
+                "stars": 65,
                 "topics": [
                   "3d-reconstruction",
                   "computer-vision",
@@ -4014,7 +4110,7 @@
                 "open_issues": 1,
                 "owner": "yzli1998",
                 "repo": "MipSLAM",
-                "stars": 60,
+                "stars": 59,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -4035,7 +4131,7 @@
                 "open_issues": 0,
                 "owner": "THU-VCLab",
                 "repo": "WaterSplat-SLAM",
-                "stars": 46,
+                "stars": 49,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -4056,7 +4152,7 @@
                 "open_issues": 0,
                 "owner": "anhthuan1999",
                 "repo": "varsplat",
-                "stars": 37,
+                "stars": 39,
                 "topics": [
                   "3dgs",
                   "3dgs-slam",
@@ -4082,7 +4178,7 @@
                 "open_issues": 0,
                 "owner": "SlamMate",
                 "repo": "Unblur-SLAM",
-                "stars": 35,
+                "stars": 36,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -4128,7 +4224,7 @@
                 "language": "C++",
                 "license": null,
                 "last_commit": "2026-06-20T11:11:16Z",
-                "open_issues": 2,
+                "open_issues": 1,
                 "owner": "Lab-of-AI-and-Robotics",
                 "repo": "GSO-SLAM",
                 "stars": 28,
@@ -4148,14 +4244,35 @@
                 "id": 1462415095,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-19T23:22:05Z",
+                "last_commit": "2026-12-17T04:16:16Z",
                 "open_issues": 0,
                 "owner": "edward62740",
                 "repo": "Facet-SLAM",
-                "stars": 20,
+                "stars": 24,
                 "topics": []
               },
               "first_seen": "2026-11-20T04:00:11.252Z"
+            },
+            {
+              "node_type": "item",
+              "title": "GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM, arXiv, 2026. [Paper",
+              "description": "] [Code] [Website]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The GOLD-SLAM project",
+                "homepage": null,
+                "id": 1469947514,
+                "language": "C++",
+                "license": "NOASSERTION",
+                "last_commit": "2027-01-01T07:50:20Z",
+                "open_issues": 0,
+                "owner": "InSAI-Lab",
+                "repo": "GOLD-SLAM",
+                "stars": 19,
+                "topics": []
+              },
+              "first_seen": "2026-11-26T05:07:30.764Z"
             },
             {
               "node_type": "item",
@@ -4215,31 +4332,10 @@
                 "open_issues": 0,
                 "owner": "lemonci",
                 "repo": "coko-slam",
-                "stars": 13,
+                "stars": 14,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
-            },
-            {
-              "node_type": "item",
-              "title": "GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM, arXiv, 2026. [Paper",
-              "description": "] [Code] [Website]",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "The GOLD-SLAM project",
-                "homepage": null,
-                "id": 1469947514,
-                "language": null,
-                "license": null,
-                "last_commit": "2026-11-28T07:32:16Z",
-                "open_issues": 0,
-                "owner": "InSAI-Lab",
-                "repo": "GOLD-SLAM",
-                "stars": 9,
-                "topics": []
-              },
-              "first_seen": "2026-11-26T05:07:30.764Z"
             },
             {
               "node_type": "item",
@@ -4306,7 +4402,7 @@
                 "open_issues": 3,
                 "owner": "rvp-group",
                 "repo": "Splat-LOAM",
-                "stars": 208,
+                "stars": 209,
                 "topics": [
                   "gaussian-splatting",
                   "lidar",
@@ -4332,7 +4428,7 @@
                 "open_issues": 1,
                 "owner": "Lab-of-AI-and-Robotics",
                 "repo": "LiDAR-GS-SLAM",
-                "stars": 55,
+                "stars": 58,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -4366,7 +4462,7 @@
                 "open_issues": 0,
                 "owner": "Xiaohao-Xu",
                 "repo": "MAC-Ego3D",
-                "stars": 81,
+                "stars": 82,
                 "topics": [
                   "3d",
                   "3d-reconstruction",
@@ -4396,7 +4492,7 @@
                 "open_issues": 2,
                 "owner": "dtc111111",
                 "repo": "mcnslam",
-                "stars": 42,
+                "stars": 41,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -4466,7 +4562,7 @@
                 "open_issues": 4,
                 "owner": "anthonysimeonov",
                 "repo": "ndf_robot",
-                "stars": 243,
+                "stars": 244,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -4564,13 +4660,40 @@
                 "open_issues": 5,
                 "owner": "UT-Austin-RPL",
                 "repo": "GIGA",
-                "stars": 162,
+                "stars": 161,
                 "topics": [
                   "3d-reconstruction",
                   "affordance",
                   "grasping",
                   "robot-learning",
                   "robot-manipulation",
+                  "robotics"
+                ]
+              },
+              "first_seen": "2026-08-28T06:57:01.585Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Ditto: Building Digital Twins of Articulated Objects from Interaction, CVPR, 2022. [Paper",
+              "description": "] [Code] [Website]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Code for Ditto: Building Digital Twins of Articulated Objects from Interaction",
+                "homepage": null,
+                "id": 433218739,
+                "language": "Jupyter Notebook",
+                "license": "MIT",
+                "last_commit": "2024-12-20T16:33:59Z",
+                "open_issues": 5,
+                "owner": "UT-Austin-RPL",
+                "repo": "Ditto",
+                "stars": 132,
+                "topics": [
+                  "3d-reconstruction",
+                  "computer-vision",
+                  "deep-learning",
+                  "digital-twin",
                   "robotics"
                 ]
               },
@@ -4594,33 +4717,6 @@
                 "repo": "grasping_field",
                 "stars": 132,
                 "topics": []
-              },
-              "first_seen": "2026-08-28T06:57:01.585Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Ditto: Building Digital Twins of Articulated Objects from Interaction, CVPR, 2022. [Paper",
-              "description": "] [Code] [Website]",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Code for Ditto: Building Digital Twins of Articulated Objects from Interaction",
-                "homepage": null,
-                "id": 433218739,
-                "language": "Jupyter Notebook",
-                "license": "MIT",
-                "last_commit": "2024-12-20T16:33:59Z",
-                "open_issues": 5,
-                "owner": "UT-Austin-RPL",
-                "repo": "Ditto",
-                "stars": 131,
-                "topics": [
-                  "3d-reconstruction",
-                  "computer-vision",
-                  "deep-learning",
-                  "digital-twin",
-                  "robotics"
-                ]
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
             },
@@ -4661,7 +4757,7 @@
                 "open_issues": 1,
                 "owner": "jeongyun0609",
                 "repo": "TranSplat",
-                "stars": 42,
+                "stars": 40,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -4731,7 +4827,7 @@
                 "open_issues": 11,
                 "owner": "JiangWenPL",
                 "repo": "FisherRF",
-                "stars": 223,
+                "stars": 224,
                 "topics": [
                   "3dgs",
                   "eccv2024"
@@ -4780,7 +4876,7 @@
                 "open_issues": 7,
                 "owner": "mikh3x4",
                 "repo": "nerf-navigation",
-                "stars": 214,
+                "stars": 213,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -4828,7 +4924,7 @@
                 "open_issues": 4,
                 "owner": "Li-Yuetao",
                 "repo": "ActiveSplat",
-                "stars": 185,
+                "stars": 189,
                 "topics": [
                   "3d-reconstruction",
                   "robotics"
@@ -4852,7 +4948,7 @@
                 "open_issues": 0,
                 "owner": "dmar-bonn",
                 "repo": "active-gs",
-                "stars": 163,
+                "stars": 165,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -4873,7 +4969,7 @@
                 "open_issues": 2,
                 "owner": "chengine",
                 "repo": "splatnav",
-                "stars": 156,
+                "stars": 158,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -4894,7 +4990,7 @@
                 "open_issues": 0,
                 "owner": "Qianzhong-Chen",
                 "repo": "grad_nav",
-                "stars": 120,
+                "stars": 118,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -4915,7 +5011,7 @@
                 "open_issues": 4,
                 "owner": "oppo-us-research",
                 "repo": "NARUTO",
-                "stars": 100,
+                "stars": 101,
                 "topics": [
                   "3d-reconstruction",
                   "active-reconstruction",
@@ -5055,7 +5151,7 @@
                 "open_issues": 0,
                 "owner": "guaMass",
                 "repo": "BEINGS",
-                "stars": 32,
+                "stars": 33,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -5076,7 +5172,7 @@
                 "open_issues": 1,
                 "owner": "StanfordMSL",
                 "repo": "SousVide",
-                "stars": 26,
+                "stars": 27,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -5118,7 +5214,7 @@
                 "open_issues": 1,
                 "owner": "tianlingemily",
                 "repo": "AREA3D",
-                "stars": 18,
+                "stars": 20,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -5167,7 +5263,7 @@
                 "open_issues": 2,
                 "owner": "MIT-SPARK",
                 "repo": "Loc-NeRF",
-                "stars": 281,
+                "stars": 282,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -5188,7 +5284,28 @@
                 "open_issues": 7,
                 "owner": "be2rlab",
                 "repo": "gsplatloc",
-                "stars": 156,
+                "stars": 157,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T06:57:01.585Z"
+            },
+            {
+              "node_type": "item",
+              "title": "LocNDF: Neural Distance Field Mapping for Robot Localization, RAL, 2023. [Paper",
+              "description": "PRBonn/LocNDF",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "LocNDF: Neural Distance Field Mapping for Robot Localization",
+                "homepage": null,
+                "id": 659623008,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2024-04-04T05:38:10Z",
+                "open_issues": 2,
+                "owner": "PRBonn",
+                "repo": "LocNDF",
+                "stars": 154,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -5216,27 +5333,6 @@
             },
             {
               "node_type": "item",
-              "title": "LocNDF: Neural Distance Field Mapping for Robot Localization, RAL, 2023. [Paper",
-              "description": "PRBonn/LocNDF",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "LocNDF: Neural Distance Field Mapping for Robot Localization",
-                "homepage": null,
-                "id": 659623008,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2024-04-04T05:38:10Z",
-                "open_issues": 2,
-                "owner": "PRBonn",
-                "repo": "LocNDF",
-                "stars": 153,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T06:57:01.585Z"
-            },
-            {
-              "node_type": "item",
               "title": "NeRF-Loc: Visual Localization with Conditional Neural Radiance Field, ICRA, 2023. [Paper",
               "description": "TencentYoutuResearch/NeRF-Loc",
               "children": [],
@@ -5251,7 +5347,7 @@
                 "open_issues": 9,
                 "owner": "TencentYoutuResearch",
                 "repo": "NeRF-Loc",
-                "stars": 116,
+                "stars": 117,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -5272,7 +5368,7 @@
                 "open_issues": 5,
                 "owner": "AtticusZeller",
                 "repo": "GsplatLoc",
-                "stars": 96,
+                "stars": 97,
                 "topics": [
                   "3d-reconstruction",
                   "6dof",
@@ -5473,7 +5569,7 @@
                 "open_issues": 19,
                 "owner": "hku-mars",
                 "repo": "GS-SDF",
-                "stars": 553,
+                "stars": 558,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:57:01.585Z"
@@ -5488,7 +5584,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T18:15:49.271Z",
+    "last_updated": "2027-01-02T03:34:03.215Z",
     "original_repository_info": {
       "archived": false,
       "description": "A comprehensive list of Implicit Representations, NeRF and 3D Gaussian Splatting papers relating to SLAM/Robotics domain, including papers, videos, codes, and related websites",
@@ -5496,11 +5592,11 @@
       "id": 575786486,
       "language": null,
       "license": null,
-      "last_commit": "2026-12-01T12:19:18Z",
-      "open_issues": 0,
+      "last_commit": "2026-12-30T07:19:28Z",
+      "open_issues": 1,
       "owner": "3D-Vision-World",
       "repo": "awesome-NeRF-and-3DGS-SLAM",
-      "stars": 2167,
+      "stars": 2177,
       "topics": [
         "3dgs",
         "awesome",
@@ -5512,7 +5608,7 @@
         "vslam"
       ]
     },
-    "original_repository_sha": "46446913f78c1d63b8bae41eda634c4776684ad4",
+    "original_repository_sha": "8eede9855324ec084948bfb6bebe37dd3d637849",
     "enhanced_repository": "enhansome/enhansome-NeRF-and-3DGS-SLAM",
     "enhanced_repository_description": null,
     "title": "awesome-NeRF-and-3DGS-SLAM with stars"
